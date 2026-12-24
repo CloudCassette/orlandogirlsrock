@@ -11,7 +11,16 @@ Empowering girls, non-binary youth, and women through music, art, and community 
 
 </div>
 
+<div class="poster-section">
+<a href="https://www.ticketweb.com/event/orlando-girls-rock-camp-fest-wills-pub-tickets/15106283" target="_blank" rel="noopener noreferrer" class="poster-link" aria-label="Orlando Girls Rock Camp Fest 4 - Buy Tickets on Ticketweb">
 <img src="/orlandogirlsrockcamp-fest4-2027.jpg?v=1" alt="Orlando Girls Rock Camp Fest 4 on Saturday, January 2nd" class="signup-image" loading="lazy" />
+</a>
+<div class="poster-cta-container">
+<a href="https://www.ticketweb.com/event/orlando-girls-rock-camp-fest-wills-pub-tickets/15106283" target="_blank" rel="noopener noreferrer" class="cta-button ticket-btn">
+Buy Tickets
+</a>
+</div>
+</div>
 
 <section id="donate" class="donate-section">
 

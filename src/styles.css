@@ -472,6 +472,65 @@ footer {
   color: var(--text-primary);
 }
 
+/* Poster & Ticket CTA */
+.poster-section {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.poster-link {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.poster-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 25px -5px rgba(236, 72, 153, 0.4);
+  text-decoration: none;
+}
+
+.poster-link .signup-image {
+  margin-bottom: 0;
+  box-shadow: none;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.poster-cta-container {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.ticket-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--accent-gradient);
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+}
+
+.ticket-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.5);
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
 /* Accessibility */
 :focus-visible {
   outline: 2px solid var(--accent-primary);
