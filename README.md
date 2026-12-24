@@ -13,7 +13,7 @@ Official website for [Orlando Girls Rock Camp](https://orlandogirlsrockcamp.com)
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 24+
 - npm
 
 ### Setup
