@@ -11,7 +11,7 @@ Empowering girls, non-binary youth, and women through music, art, and community 
 
 </div>
 
-<img src="/orlandogirlsrockcamp-fest4.jpg" alt="Orlando Girls Rock Camp Fest 4 on Saturday, January 2nd" class="signup-image" loading="lazy" />
+<img src="/orlandogirlsrockcamp-fest4-2027.jpg?v=1" alt="Orlando Girls Rock Camp Fest 4 on Saturday, January 2nd" class="signup-image" loading="lazy" />
 
 <section id="donate" class="donate-section">
 
